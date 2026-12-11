@@ -1,0 +1,79 @@
+{
+  "recordedAtWib": "2026-12-12 ~06:16 WIB",
+  "network": "CKB testnet (Pudge), Fiber fnn v0.10.1, self-run merchant+payer nodes",
+  "video": "video/cetakdulu-demo.mp4 (133.6s, 1920x1080, H.264)",
+  "merchantChannelLocalBalanceCkbBeforeRecording": "2.51",
+  "merchantChannelLocalBalanceCkbAfterPayment": "3.26",
+  "payClickToPaidUiMs": 880,
+  "order": {
+    "id": "b1cf99c1",
+    "createdAt": "2026-12-11T23:16:25.176Z",
+    "nickname": "Agit - Teknik Informatika",
+    "filename": "laporan-praktikum.pdf",
+    "pages": 7,
+    "copies": 2,
+    "color": false,
+    "perPageIdr": 500,
+    "printIdr": 7000,
+    "serviceFeeIdr": 500,
+    "totalIdr": 7500,
+    "demoIdrPerCkb": 10000,
+    "shannons": "75000000",
+    "ckb": "0.75",
+    "status": "completed",
+    "history": [
+      {
+        "status": "awaiting_payment",
+        "at": "2026-12-11T23:16:25.176Z"
+      },
+      {
+        "status": "queued",
+        "at": "2026-12-11T23:16:49.974Z"
+      },
+      {
+        "status": "printing",
+        "at": "2026-12-11T23:17:09.084Z"
+      },
+      {
+        "status": "ready",
+        "at": "2026-12-11T23:17:13.911Z"
+      },
+      {
+        "status": "completed",
+        "at": "2026-12-11T23:17:25.100Z"
+      }
+    ],
+    "queueNumber": 1,
+    "paymentMode": "fiber-testnet",
+    "invoiceAddress": "fibt750000001peucv7vf6h6gfw0pmm6vhysyukkua3rw720aw0qa00krl8x70vcug6znl9tgwp6q94nyf0phzlpqc5kft5p0vnca7mqtvynuhcrjwvy6d0475nhekcwf8la6rtahze84ffttyumc2etl32dyp7uyuw6zwkyjp7qs68ta8anhwtk0la247tzdap8tm08fxn069rgt7rs7ngu7vu3ed7u03vl9e2pdadvc73n6yv3e7us8e9dr49fdrw9gpm93luh08j5n57j9g6kkqllkheesr8njjzh0d3tl08n5kaj4qtd0rllu6drcadr0nukuq8jp54kj739h5nw0qjfwqjh9e9elyn35cq4dsl6qhvu64krktrckmsccq77rfvl",
+    "paymentHash": "0x64447f4d3885e4abf88ddaef80abdc32ee9db24503b949031fdf18441343061e",
+    "invoiceStatus": "Paid",
+    "expiresAt": "2026-12-11T23:31:25.304Z",
+    "demoPayment": {
+      "status": "Success",
+      "feeShannons": "0",
+      "paymentHash": "0x64447f4d3885e4abf88ddaef80abdc32ee9db24503b949031fdf18441343061e",
+      "at": "2026-12-11T23:16:49.205Z"
+    },
+    "paidAt": "2026-12-11T23:16:49.974Z",
+    "fileDeletedAt": "2026-12-11T23:17:25.101Z",
+    "pickupCode": "[shown in video to customer; redacted in evidence]"
+  },
+  "fiberAfter": {
+    "mode": "fiber-testnet",
+    "online": true,
+    "version": "0.10.1",
+    "payerOnline": true,
+    "channel": {
+      "id": "0x3802e00ec333347943a60d513cc100ec8cd086d165a9e8b27cf19c914258476a",
+      "state": "ChannelReady",
+      "localBalanceCkb": "3.26"
+    }
+  },
+  "note": "New payment made during the recording (not a replay). Demo wallet = demo own second testnet node. No preimage, keys, password, or customer token in this file. Rp10,000=1 testnet CKB is a declared demo rate, not a market rate.",
+  "merchantNodeGetInvoice": {
+    "status": "Paid",
+    "currency": "Fibt",
+    "amount": "0x47868c0"
+  }
+}

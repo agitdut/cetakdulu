@@ -1,0 +1,10 @@
+{
+  "note": "After API E2E (order add2c5e5) + full UI E2E (order 44818ae6, screenshots 01-06) + merchant transitions. Channel balance in e2e-order-paid.json was a 3s-cached pre-payment read (1.01); final merchant local balance 2.51 CKB = 1.01 + 0.75 + 0.75.",
+  "merchantSummary": {"paidOrders": 2, "pagesPrinted": 28, "testnetCkbReceived": "1.5", "simulatedOrders": 0},
+  "channel": {"id": "0x3802e00ec333347943a60d513cc100ec8cd086d165a9e8b27cf19c914258476a", "state": "ChannelReady", "merchantLocalBalanceCkb": "2.51"},
+  "orders": [
+    {"id": "add2c5e5", "status": "completed (queued->printing->ready->completed via merchant API; PDF deleted on completion)", "invoiceStatus": "Paid", "ckb": "0.75", "payment": "Success, fee 0 shannons", "payMs": 788},
+    {"id": "44818ae6", "status": "queued", "invoiceStatus": "Paid", "ckb": "0.75", "payment": "Success, fee 0 shannons", "uiPayToPickupCodeMs": 820}
+  ],
+  "negativeChecks": {"invalidTransition": 409, "wrongMerchantPin": 401, "offlineOrderCreate": "503, order NOT created", "nonPdfUpload": 422, "simulationInvoiceLabel": "SIMULATED-INVOICE-NOT-A-REAL-FIBER-INVOICE-..."}
+}

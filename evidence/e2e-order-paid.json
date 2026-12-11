@@ -1,0 +1,71 @@
+{
+  "at": "2026-12-11T23:11:56.647Z",
+  "finishedAt": "2026-12-11T23:11:57.599Z",
+  "network": "CKB testnet (Pudge), Fiber fnn v0.10.1, self-run merchant+payer nodes",
+  "quote": {
+    "pages": 7,
+    "filename": "laporan-praktikum.pdf",
+    "sizeBytes": 2706
+  },
+  "order": {
+    "id": "add2c5e5",
+    "createdAt": "2026-12-11T23:11:56.688Z",
+    "nickname": "Agit - Teknik Informatika",
+    "filename": "laporan-praktikum.pdf",
+    "pages": 7,
+    "copies": 2,
+    "color": false,
+    "perPageIdr": 500,
+    "printIdr": 7000,
+    "serviceFeeIdr": 500,
+    "totalIdr": 7500,
+    "demoIdrPerCkb": 10000,
+    "shannons": "75000000",
+    "ckb": "0.75",
+    "status": "queued",
+    "history": [
+      {
+        "status": "awaiting_payment",
+        "at": "2026-12-11T23:11:56.688Z"
+      },
+      {
+        "status": "queued",
+        "at": "2026-12-11T23:11:57.585Z"
+      }
+    ],
+    "queueNumber": 1,
+    "pickupCode": "[shown to customer only - redacted in evidence]",
+    "paymentMode": "fiber-testnet",
+    "invoiceAddress": "fibt750000001peucv7vf6h6gfw0pmm6vkgv4hcv3l7kj9yvmsvpl7hdcsver2jju05set22pcxajtdlygzjqnkasf4ntlnsk6hffu6j5mz959v0vnydnp9pv3yzmhtylkltuhq2ad82ve3tvl0ucdq3mm8vzmay5cjxw2fcxkrks8h5rys9tn9dxvsjxaypsrc2w7q67npnpxs7pxwtjcv06pen4gelwj96f555qfvew8umtv6uyk8qlu0ydwcrw02s5c94cvjkhl437ptm9srlesq7haf6w0td8qkv43kl74lgnu437gk6dctyte06sgrz3nr04j7qaq99rg092pekt7pwm7qndhrhhv907u0vvtj0svgkm9du29ykag6f4qpayze6p",
+    "paymentHash": "0xf2ba0ba77ebeb3e4d7712787139a5d8552ebd64834c91c4fce4b258358bea9a2",
+    "invoiceStatus": "Paid",
+    "expiresAt": "2026-12-11T23:26:56.700Z",
+    "demoPayment": {
+      "status": "Success",
+      "feeShannons": "0",
+      "paymentHash": "0xf2ba0ba77ebeb3e4d7712787139a5d8552ebd64834c91c4fce4b258358bea9a2",
+      "at": "2026-12-11T23:11:56.879Z"
+    },
+    "paidAt": "2026-12-11T23:11:57.585Z"
+  },
+  "merchantSummary": {
+    "paidOrders": 1,
+    "pagesPrinted": 14,
+    "testnetCkbReceived": "0.75",
+    "simulatedOrders": 0
+  },
+  "merchantSawOrder": true,
+  "pickupCodeVerified": true,
+  "fiber": {
+    "mode": "fiber-testnet",
+    "online": true,
+    "version": "0.10.1",
+    "payerOnline": true,
+    "channel": {
+      "id": "0x3802e00ec333347943a60d513cc100ec8cd086d165a9e8b27cf19c914258476a",
+      "state": "ChannelReady",
+      "localBalanceCkb": "1.01"
+    }
+  },
+  "note": "No preimage/secret/customer token in this file. Demo wallet = demo's own second testnet node."
+}
